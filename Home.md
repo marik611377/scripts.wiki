@@ -1,5 +1,7 @@
 # Welcome to the Scripts Wiki
-### \* Note: This does not explain anything, just a showcase
+
+**\* Note: This does not explain anything, just a showcase**
+
 ---
 ### Markdown Basic Coloring
 | Code | Appearance |
