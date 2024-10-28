@@ -6,8 +6,8 @@
 ### Markdown Basic Coloring
 | Code | Appearance |
 | ---- | --------- |
-| `$\color{red}Red}$` | $\color{red}{\text{Red}}$ |
-| `$\color{green}Green}$` | $\color{green}{\text{Green}}$ |
+| `$\color{red}{\text{Red}}$` | $\color{red}{\text{Red}}$ |
+| `$\color{green}{\text{Green}}$` | $\color{green}{\text{Green}}$ |
 | `$\color{lightgreen}{\text{Light Green}}$` | $\color{lightgreen}{\text{Light Green}}$ |
 | `$\color{blue}{/text{Blue}}$` | $\color{blue}{\text{Blue}}$ |
 | `$\color{lightblue}{\text{Light Blue}}$` | $\color{lightblue}{\text{Light Blue}}$ |
